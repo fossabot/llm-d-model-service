@@ -58,6 +58,7 @@ When a *ModelService* resource is reconciled:
 The result is a fully managed inference stack for the base model.
 
 ![model-service-arch](model-service-arch.png)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fllm-d%2Fllm-d-model-service.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fllm-d%2Fllm-d-model-service?ref=badge_shield)
 
 ## Best Practices
 
@@ -98,3 +99,7 @@ The result is a fully managed inference stack for the base model.
 
 8. Enable multi-node inferencing: for instance, using LWS integration
 # llm-d-modelservice
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fllm-d%2Fllm-d-model-service.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fllm-d%2Fllm-d-model-service?ref=badge_large)
